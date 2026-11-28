@@ -113,7 +113,7 @@ public class OrderService {
 
         List<OrderItemResponse> itemResponses = new ArrayList<>();
         for (OrderItem oi : pendingOrderItems) {
-            oi.setOrder(s   avedOrder);
+            oi.setOrder(savedOrder);
             OrderItem savedItem = orderItemRepository.save(oi);
 
             OrderItemResponse itemRes = new OrderItemResponse();
